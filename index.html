@@ -32,7 +32,8 @@
   a:hover { text-decoration-color: var(--ink); }
   :focus-visible { outline: 1px solid var(--ink); outline-offset: 3px; }
 
-  .wrap { max-width: 40rem; margin: 0 auto; padding: 0 1.5rem; }
+  .wrap { max-width: 64rem; margin: 0 auto; padding: 0 2.5rem; }
+  .lede, .tldr, .entries p { max-width: 46rem; }
 
   /* Nav */
   nav.top { display: flex; justify-content: space-between; align-items: center; padding: 2rem 0; font-size: .9rem; }
@@ -100,7 +101,22 @@
   footer .links { margin-bottom: .75rem; font-size: .85rem; }
   footer p { margin: 0; }
 
+  @media (min-width: 900px) {
+    body { font-size: 1.0625rem; }
+    nav.top { padding: 2.5rem 0; }
+    .hero { padding: 4.5rem 0 4rem; }
+    .who { gap: 1.75rem; margin-bottom: 2rem; }
+    .avatar { width: 152px; height: 152px; }
+    h1 { font-size: 2rem; }
+    .role { font-size: 1.05rem; }
+    section { padding: 3rem 0; }
+    .news li { grid-template-columns: 7rem 1fr; gap: 2rem; }
+    .pub { grid-template-columns: 7rem 1fr; gap: 2rem; }
+    .timeline li { grid-template-columns: 9rem 1fr; gap: 2rem; }
+  }
+
   @media (max-width: 520px) {
+    .wrap { padding: 0 1.5rem; }
     nav.top ul { gap: 1rem; }
     .hero { padding-top: 1.5rem; }
     .pub { grid-template-columns: 1fr; gap: .1rem; }
